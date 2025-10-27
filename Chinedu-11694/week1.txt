@@ -1,0 +1,5 @@
+Software engineering is a disciplined approach to the development, operation, and maintenance of software systems. It involves applying engineering principles and systematic methods to ensure that software is reliable, efficient, and meets user requirements. 
+
+Unlike traditional programming, software engineering focuses on the entire software development lifecycle — including design, implementation, testing, deployment, and maintenance. It also emphasizes teamwork, project management, and quality assurance to produce scalable and maintainable software products. 
+
+In essence, software engineering bridges the gap between theoretical computer science and practical software development, ensuring that software solutions are both technically sound and economically viable.
